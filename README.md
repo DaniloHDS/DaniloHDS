@@ -69,10 +69,9 @@ REST API for customer management with full CRUD, case-insensitive name search, a
 
 ---
 
-# 🚀 Philosophy
+## 🚀 Philosophy
 
-> _"Code is not just about solving problems.  
-> It's about building solutions that organize processes, scale, and generate real value."_
+> _"I write code to be clear, tested, and easy to maintain, because good software is software other people can trust and build on."_
 
 ---
 
